@@ -1,0 +1,22 @@
+# Dependencies / local tooling
+node_modules/
+.test-tools/
+output/
+dist/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs & secrets
+*.log
+.env
+.env.*
